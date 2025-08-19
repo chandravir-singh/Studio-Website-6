@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Creative</title>
+    <!-- Tailwind CSS CDN for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Font: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f7f7;
+            color: #1a202c;
+        }
+
+        .hero-image {
+            background-image: url('https://placehold.co/1920x1080/e5e7eb/6b7280?text=Studio+Creative');
+            background-size: cover;
+            background-position: center;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        .service-card:hover .service-image {
+            transform: scale(1.05);
+            transition: transform 0.3s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 bg-white shadow-sm py-4">
+        <nav class="container mx-auto px-4 md:px-6 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-gray-800">Studio Creative</a>
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="text-gray-600 hover:text-gray-900 transition-colors">Home</a>
+                <a href="#spaces" class="text-gray-600 hover:text-gray-900 transition-colors">Spaces</a>
+                <a href="#services" class="text-gray-600 hover:text-gray-900 transition-colors">Services</a>
+                <a href="#contact" class="text-gray-600 hover:text-gray-900 transition-colors">Contact</a>
+                <a href="#book" class="bg-gray-800 text-white px-4 py-2 rounded-full hover:bg-gray-700 transition-colors">Book Now</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden text-gray-800 focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative hero-image h-[70vh] md:h-screen flex items-center justify-center text-center text-white">
+        <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+        <div class="relative z-10 p-6 md:p-10">
+            <h1 class="text-3xl md:text-6xl font-extrabold tracking-tight drop-shadow-lg">
+                Turn Your Vision into Reality
+            </h1>
+            <p class="mt-4 text-lg md:text-xl max-w-2xl mx-auto font-light">
+                A flexible, vibrant studio space designed for artists, brands, and storytellers.
+            </p>
+            <a href="#book" class="mt-8 inline-block bg-white text-gray-800 font-bold py-3 px-8 rounded-full shadow-lg hover:bg-gray-200 transition-all transform hover:scale-105">
+                Book Your Session
+            </a>
+        </div>
+    </section>
+
+    <!-- Welcome & About Section -->
+    <section class="py-16 md:py-24 bg-white" id="about">
+        <div class="container mx-auto px-4 md:px-6 text-center max-w-4xl">
+            <h2 class="text-2xl md:text-4xl font-semibold text-gray-800">Welcome to Studio Creative</h2>
+            <p class="mt-4 text-lg text-gray-600 leading-relaxed">
+                Whether you're capturing lookbooks, crafting your next campaign, or bringing your designs to life, our 10+ styled setups have everything you need to turn your vision into reality.
+            </p>
+        </div>
+    </section>
+
+    <!-- Spaces Section -->
+    <section id="spaces" class="py-16 md:py-24">
+        <div class="container mx-auto px-4 md:px-6">
+            <h2 class="text-3xl md:text-4xl font-semibold text-center text-gray-800 mb-12">Our Featured Spaces</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Minimalist White -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden service-card">
+                    <img class="service-image w-full h-64 object-cover object-center transform transition-transform" src="https://placehold.co/800x600/f3f4f6/6b7280?text=Minimalist+White" alt="Minimalist White studio space">
+                    <div class="p-6">
+                        <h3 class="font-semibold text-xl text-gray-800">Minimalist White</h3>
+                        <p class="mt-2 text-gray-600">Perfect for clean product shots and high-fashion editorials.</p>
+                    </div>
+                </div>
+                <!-- Industrial Loft -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden service-card">
+                    <img class="service-image w-full h-64 object-cover object-center transform transition-transform" src="https://placehold.co/800x600/d1d5db/374151?text=Industrial+Loft" alt="Industrial Loft studio space">
+                    <div class="p-6">
+                        <h3 class="font-semibold text-xl text-gray-800">Industrial Loft</h3>
+                        <p class="mt-2 text-gray-600">Raw textures and urban vibes for edgy campaigns.</p>
+                    </div>
+                </div>
+                <!-- Color Play Room -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden service-card">
+                    <img class="service-image w-full h-64 object-cover object-center transform transition-transform" src="https://placehold.co/800x600/f87171/fff?text=Color+Play+Room" alt="Color Play Room studio space">
+                    <div class="p-6">
+                        <h3 class="font-semibold text-xl text-gray-800">Color Play Room</h3>
+                        <p class="mt-2 text-gray-600">Vibrant backdrops for bold, creative projects.</p>
+                    </div>
+                </div>
+                <!-- Natural Light Atelier -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden service-card">
+                    <img class="service-image w-full h-64 object-cover object-center transform transition-transform" src="https://placehold.co/800x600/dcfce7/10b981?text=Natural+Light+Atelier" alt="Natural Light Atelier studio space">
+                    <div class="p-6">
+                        <h3 class="font-semibold text-xl text-gray-800">Natural Light Atelier</h3>
+                        <p class="mt-2 text-gray-600">Floor-to-ceiling windows with perfect north light.</p>
+                    </div>
+                </div>
+                <!-- Cyclorama Stage -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden service-card">
+                    <img class="service-image w-full h-64 object-cover object-center transform transition-transform" src="https://placehold.co/800x600/e0e7ff/4338ca?text=Cyclorama+Stage" alt="Cyclorama Stage studio space">
+                    <div class="p-6">
+                        <h3 class="font-semibold text-xl text-gray-800">Cyclorama Stage</h3>
+                        <p class="mt-2 text-gray-600">Seamless infinity cove for limitless creativity.</p>
+                    </div>
+                </div>
+                <!-- Modern Apartment -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden service-card">
+                    <img class="service-image w-full h-64 object-cover object-center transform transition-transform" src="https://placehold.co/800x600/a3e635/4d7c0f?text=Modern+Apartment" alt="Modern Apartment studio space">
+                    <div class="p-6">
+                        <h3 class="font-semibold text-xl text-gray-800">Modern Apartment</h3>
+                        <p class="mt-2 text-gray-600">Lifestyle setting for authentic brand storytelling.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4 md:px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-semibold text-gray-800 mb-12">Our Services & More</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Service Item 1 -->
+                <div class="p-6 rounded-xl bg-gray-100 shadow-md transform transition-transform hover:scale-105">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-12 h-12 mx-auto text-gray-800">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 4.5l.006-.006m-.006.006h.006m-.006 18h.006m-.006-18c-.01-1.05.835-1.92 1.905-1.92h15.938c1.07 0 1.905.87 1.905 1.92c0 2.21-1.79 4-4 4h-1.5c-.828 0-1.5-.672-1.5-1.5v-1.5c0-.828-.672-1.5-1.5-1.5h-3c-.828 0-1.5.672-1.5 1.5v1.5c0 .828-.672 1.5-1.5 1.5H7.75c-2.21 0-4-1.79-4-4Z" />
+                    </svg>
+                    <h3 class="mt-4 font-semibold text-lg text-gray-800">Studio Rental</h3>
+                    <p class="mt-2 text-gray-600">Access to all of our unique styled spaces for your projects.</p>
+                </div>
+                <!-- Service Item 2 -->
+                <div class="p-6 rounded-xl bg-gray-100 shadow-md transform transition-transform hover:scale-105">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-12 h-12 mx-auto text-gray-800">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.75a.75.75 0 1 1 0-1.5.75.75 0 0 1 0 1.5ZM12 12.75a.75.75 0 1 1 0-1.5.75.75 0 0 1 0 1.5ZM12 18.75a.75.75 0 1 1 0-1.5.75.75 0 0 1 0 1.5Z" />
+                    </svg>
+                    <h3 class="mt-4 font-semibold text-lg text-gray-800">Creative Direction</h3>
+                    <p class="mt-2 text-gray-600">Expert guidance to help you craft your next campaign or project.</p>
+                </div>
+                <!-- Service Item 3 -->
+                <div class="p-6 rounded-xl bg-gray-100 shadow-md transform transition-transform hover:scale-105">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-12 h-12 mx-auto text-gray-800">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M11.4 12c.004-.006 0-3.375.006-3.375M12 12a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3Zm-.6-4.5h-.006M12.6 19.5h-.006M7.5 7.5a4.5 4.5 0 1 1-9 0 4.5 4.5 0 0 1 9 0ZM19.5 7.5a4.5 4.5 0 1 1-9 0 4.5 4.5 0 0 1 9 0Zm-10.5 9a4.5 4.5 0 1 1-9 0 4.5 4.5 0 0 1 9 0Zm10.5 0a4.5 4.5 0 1 1-9 0 4.5 4.5 0 0 1 9 0Z" />
+                    </svg>
+                    <h3 class="mt-4 font-semibold text-lg text-gray-800">Equipment Rental</h3>
+                    <p class="mt-2 text-gray-600">Professional-grade cameras, lighting, and sound equipment available.</p>
+                </div>
+                <!-- Service Item 4 -->
+                <div class="p-6 rounded-xl bg-gray-100 shadow-md transform transition-transform hover:scale-105">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-12 h-12 mx-auto text-gray-800">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M6 18.75c3.75-1.125 7.5-3.375 7.5-12a2.25 2.25 0 0 0-4.5 0c0 1.125-.375 2.25-1.125 3.375a2.25 2.25 0 0 0-4.5 0c0 1.125-.375 2.25-1.125 3.375A2.25 2.25 0 0 0 6 18.75Z" />
+                    </svg>
+                    <h3 class="mt-4 font-semibold text-lg text-gray-800">Workshops & Events</h3>
+                    <p class="mt-2 text-gray-600">A perfect venue for creative workshops, pop-ups, and more.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action / Booking Section -->
+    <section id="book" class="py-16 md:py-24 bg-gray-800 text-white">
+        <div class="container mx-auto px-4 md:px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-semibold mb-4">Ready to Create?</h2>
+            <p class="text-lg mb-8 max-w-2xl mx-auto">
+                Book your session today and bring your artistic vision to life at Studio Creative.
+            </p>
+            <a href="#" class="inline-block bg-white text-gray-800 font-bold py-3 px-8 rounded-full shadow-lg hover:bg-gray-200 transition-all transform hover:scale-105">
+                Book Your Studio Time
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="py-8 bg-gray-900 text-gray-300">
+        <div class="container mx-auto px-4 md:px-6 text-center">
+            <p class="text-sm">
+                &copy; 2024 Studio Creative. All Rights Reserved.
+            </p>
+            <div class="mt-4 flex justify-center space-x-4">
+                <a href="#" class="hover:text-white transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.071 1.17.062 1.954.236 2.511.459a4.989 4.989 0 0 1 1.772 1.153 4.99 4.99 0 0 1 1.153 1.772c.223.557.397 1.341.459 2.511.062 1.266.071 1.646.071 4.85s-.012 3.584-.071 4.85c-.062 1.17-.236 1.954-.459 2.511a4.989 4.989 0 0 1-1.153 1.772 4.99 4.99 0 0 1-1.772 1.153c-.557.223-1.341.397-2.511.459-1.266.062-1.646.071-4.85.071s-3.584-.012-4.85-.071c-1.17-.062-1.954-.236-2.511-.459a4.989 4.989 0 0 1-1.772-1.153 4.99 4.99 0 0 1-1.153-1.772c-.223-.557-.397-1.341-.459-2.511-.062-1.266-.071-1.646-.071-4.85s.012-3.584.071-4.85c.062-1.17.236-1.954.459-2.511a4.989 4.989 0 0 1 1.153-1.772A4.99 4.99 0 0 1 3.763 2.623c.557-.223 1.341-.397 2.511-.459 1.266-.062 1.646-.071 4.85-.071zm0-2.163c-3.259 0-3.667.014-4.947.072-1.385.074-2.368.277-3.21.611-1.201.474-2.138 1.411-2.613 2.613-.334.842-.537 1.825-.611 3.21-.058 1.28-.072 1.688-.072 4.947s.014 3.667.072 4.947c.074 1.385.277 2.368.611 3.21 1.58 3.961 6.848 5.485 10.155 5.485s8.575-1.524 10.155-5.485c.334-.842.537-1.825.611-3.21.058-1.28.072-1.688.072-4.947s-.014-3.667-.072-4.947c-.074-1.385-.277-2.368-.611-3.21-1.58-3.961-6.848-5.485-10.155-5.485zm1.25 15.688a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm-2.5-3.375a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm0-1.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg>
+                </a>
+                <a href="#" class="hover:text-white transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M19.615 3.184c-1.127-.089-2.285-.04-3.412.083-1.071.12-2.148.276-3.213.565-1.066.289-2.13.73-3.184 1.328-.962.548-1.87 1.173-2.736 1.956-.866.782-1.691 1.636-2.476 2.535-1.196 1.36-2.14 2.898-2.825 4.545-.685 1.647-1.107 3.444-1.286 5.304-.179 1.86-.188 3.864-.025 5.753.163 1.889.516 3.737 1.058 5.539.542 1.802 1.25 3.526 2.115 5.163.865 1.636 1.87 3.164 2.999 4.58.26.313.57.579.919.807.35.228.74.39 1.155.486.416.095.849.11 1.272.043.424-.067.84-.216 1.24-.448.399-.232.784-.523 1.156-.87.371-.347.72-.73 1.037-1.144.317-.414.598-.865.848-1.349.25-.484.46-1.002.63-1.547.17-1.229.23-2.5.17-3.778-.06-1.278-.205-2.54-.436-3.79-.23-1.25-.56-2.484-1.02-3.69-.459-1.206-1.04-2.387-1.74-3.535-1.428-2.34-3.585-4.14-6.023-5.385-2.438-1.246-5.118-1.85-7.77-1.85z" /></svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
